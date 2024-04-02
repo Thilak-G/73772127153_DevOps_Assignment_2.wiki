@@ -1,4 +1,3 @@
-# Docker
 ## 1. Develop an app which you want to Containerize
 ### Here i'm having a simple java app
 ![](https://github.com/Thilak-G/73772127153_DevOps_Assignment_2/blob/main/Screenshot%202024-04-02%20102344.png)
